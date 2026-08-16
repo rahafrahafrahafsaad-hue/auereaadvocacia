@@ -1,0 +1,491 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #070707;
+    color: #f5f1e8;
+    overflow-x: hidden;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(7, 7, 7, 0.88);
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #d4af37;
+}
+
+.header nav {
+    display: flex;
+    gap: 35px;
+}
+
+.header nav a {
+    color: #d8d4ca;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    color: #d4af37;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    min-height: 100vh;
+    padding: 160px 7% 100px;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+}
+
+.small-title {
+    color: #c9a227;
+    font-size: 13px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(50px, 8vw, 95px);
+    line-height: 0.95;
+    font-weight: 600;
+    letter-spacing: -4px;
+    margin-bottom: 35px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #d4af37;
+}
+
+.hero-text {
+    max-width: 600px;
+    color: #a9a59b;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* =========================
+   BRILHO DOURADO
+========================= */
+
+.hero-glow {
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    right: 5%;
+    top: 20%;
+
+    background: rgba(212, 175, 55, 0.12);
+
+    filter: blur(120px);
+
+    border-radius: 50%;
+}
+
+/* =========================
+   BOTÕES
+========================= */
+
+.button {
+    display: inline-block;
+
+    padding: 16px 30px;
+
+    background: linear-gradient(
+        135deg,
+        #8a6d1d,
+        #d4af37
+    );
+
+    color: #080808;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 0 25px rgba(212, 175, 55, 0.2);
+}
+
+.button:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 0 35px rgba(212, 175, 55, 0.45);
+}
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.section {
+    padding: 130px 7%;
+}
+
+.section-title {
+    margin-bottom: 70px;
+}
+
+.section-title > p {
+    color: #c9a227;
+
+    font-size: 12px;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    font-size: clamp(40px, 6vw, 70px);
+
+    line-height: 1;
+
+    font-weight: 500;
+
+    letter-spacing: -2px;
+}
+
+.section-title h2 span {
+    color: #d4af37;
+}
+
+/* =========================
+   SOBRE
+========================= */
+
+.about-content {
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 60px;
+}
+
+.about-card {
+    position: relative;
+
+    padding: 45px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(75, 62, 20, 0.25),
+            rgba(15, 15, 15, 0.6)
+        );
+
+    border: 1px solid rgba(212, 175, 55, 0.3);
+
+    border-radius: 12px;
+}
+
+.card-number {
+    color: #b8962e;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 35px;
+}
+
+.about-card h3 {
+    font-size: 28px;
+
+    margin-bottom: 20px;
+
+    color: #e1c45c;
+}
+
+.about-card p {
+    color: #aaa69d;
+
+    line-height: 1.8;
+}
+
+.about-info {
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 35px;
+}
+
+.about-info div {
+    padding-bottom: 25px;
+
+    border-bottom:
+        1px solid #29251a;
+}
+
+.about-info strong {
+    display: block;
+
+    color: #d8d2c4;
+
+    font-size: 18px;
+
+    margin-bottom: 8px;
+}
+
+.about-info span {
+    color: #807a6e;
+
+    font-size: 13px;
+}
+
+/* =========================
+   SERVIÇOS
+========================= */
+
+.services-section {
+    background: #0b0b0b;
+}
+
+.services-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+.service-card {
+    min-height: 250px;
+
+    padding: 35px;
+
+    background: #101010;
+
+    border: 1px solid #29251a;
+
+    border-radius: 10px;
+
+    transition: 0.4s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #b8962e;
+
+    background: #14130f;
+
+    box-shadow:
+        0 15px 50px rgba(212, 175, 55, 0.12);
+}
+
+.service-card > span {
+    color: #b8962e;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+}
+
+.service-card h3 {
+    margin-top: 45px;
+
+    margin-bottom: 15px;
+
+    font-size: 23px;
+
+    color: #e1c45c;
+}
+
+.service-card p {
+    color: #8e8a81;
+
+    line-height: 1.7;
+}
+
+/* =========================
+   CONTATO
+========================= */
+
+.contact-section {
+    padding: 150px 7%;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.contact-content {
+    position: relative;
+
+    z-index: 2;
+}
+
+.contact-content > p:first-child {
+    color: #c9a227;
+
+    letter-spacing: 4px;
+
+    font-size: 12px;
+
+    margin-bottom: 25px;
+}
+
+.contact-content h2 {
+    font-size: clamp(45px, 7vw, 80px);
+
+    margin-bottom: 25px;
+
+    color: #f0e8d3;
+}
+
+.contact-text {
+    color: #918c82;
+
+    margin-bottom: 35px;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    padding: 35px 7%;
+
+    border-top:
+        1px solid #29251a;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #665f53;
+
+    font-size: 13px;
+}
+
+footer strong {
+    color: #d4af37;
+}
+
+/* =========================
+   EFEITO DE LINHA DOURADA
+========================= */
+
+section {
+    position: relative;
+}
+
+section::before {
+    content: "";
+
+    position: absolute;
+
+    left: 7%;
+
+    top: 0;
+
+    width: 45px;
+
+    height: 1px;
+
+    background: #d4af37;
+
+    opacity: 0.6;
+}
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 20px;
+    }
+
+    .header nav {
+        gap: 12px;
+    }
+
+    .header nav a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 140px 25px 80px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .section {
+        padding: 90px 25px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+}
